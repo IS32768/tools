@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+ <div id="homepage">
+    <h1>ForParfect</h1>
+    <p>このツールを使うとテスト前などに知識を覚えられます。</p>
+    <button class="tomake">問題を作る</button>
+  </div>
+  <div id="makepage">
+    <header>
+      <h2>ForParfect</h2>作問モード
+    <button class="tohome">ホームへ</button>
+    <button class="toanswer">解答モードへ</button>
+    <button id="print">プリント</button>
+    </header>
+    <fieldset id="addquestion">
+      <input id="question" type="text" placeholder="問題文">
+      <input id="answer" type="text" placeholder="解答">
+      <input id="explanation" type="text" placeholder="解説　省略可">
+      <button id="make">問題を追加</button>
+    </fieldset>
+    <div id=questions></div>
+  </div>
+  <div id="answerpage">
+    <button class="tomake">問題を作る</button>
+    <button class="tohome">ホームへ</button>
+    <fieldset id="test">
+      <div id="Question"></div>
+      <input id="youranswer" placeholder="解答を入力">
+      <button id="answering">解答</button>
+      <div id="result"></div>
+      <div id="Answer"></div>
+      <div id="Explanation"></div>
+      <button id="next">次へ</button>
+    </fieldset>
+    <div id="circle"></div>
+    <div id="cross"></div>
+  </div>
+  <canvas id="works" hidden></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
